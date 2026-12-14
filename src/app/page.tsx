@@ -4,7 +4,6 @@ import Skills from '@/components/sections/Skills'
 import Projects from '@/components/sections/Projects'
 import Experience from '@/components/sections/Experience'
 import Contact from '@/components/sections/Contact'
-import InteractiveTerminal from '@/components/sections/InteractiveTerminal'
 import VibeCoding from '@/components/sections/VibeCoding'
 
 export default function Home() {
@@ -12,11 +11,10 @@ export default function Home() {
     <div className="relative">
       <div className="relative z-10">
         <Hero />
-        <About />
-        <Skills />
-        <VibeCoding />
-        <InteractiveTerminal />
         <Projects />
+        <VibeCoding />
+        <Skills />
+        <About />
         <Experience />
         <Contact />
       </div>

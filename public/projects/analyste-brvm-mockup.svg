@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="760" viewBox="0 0 1200 760">
+  <rect width="1200" height="760" fill="#f7f1df"/>
+  <rect x="36" y="36" width="1128" height="688" rx="18" fill="#111" stroke="#111" stroke-width="12"/>
+  <rect x="66" y="66" width="1068" height="628" rx="12" fill="#fff" stroke="#111" stroke-width="8"/>
+  <rect x="66" y="66" width="1068" height="82" rx="12" fill="#6ee7b7" stroke="#111" stroke-width="8"/>
+  <text x="96" y="119" fill="#111" font-family="Arial, sans-serif" font-size="34" font-weight="900">ANALYSTE BRVM</text>
+  <rect x="96" y="176" width="630" height="238" rx="14" fill="#ffef2f" stroke="#111" stroke-width="8"/>
+  <text x="126" y="220" fill="#111" font-family="Arial, sans-serif" font-size="22" font-weight="700">PORTefeuille</text>
+  <polyline points="126,355 210,320 290,338 374,250 454,284 548,210 694,240" fill="none" stroke="#111" stroke-width="12"/>
+  <rect x="756" y="176" width="348" height="238" rx="14" fill="#8d5cff" stroke="#111" stroke-width="8"/>
+  <text x="788" y="220" fill="#fff" font-family="Arial, sans-serif" font-size="22" font-weight="700">ASSISTANT IA</text>
+  <rect x="788" y="248" width="284" height="62" rx="10" fill="#fff" stroke="#111" stroke-width="6"/>
+  <rect x="788" y="326" width="284" height="58" rx="10" fill="#ff78bd" stroke="#111" stroke-width="6"/>
+  <rect x="96" y="444" width="300" height="212" rx="14" fill="#ff78bd" stroke="#111" stroke-width="8"/>
+  <rect x="426" y="444" width="300" height="212" rx="14" fill="#f7f1df" stroke="#111" stroke-width="8"/>
+  <rect x="756" y="444" width="348" height="212" rx="14" fill="#fff" stroke="#111" stroke-width="8"/>
+  <text x="126" y="490" fill="#111" font-family="Arial, sans-serif" font-size="20" font-weight="800">Actions suivies</text>
+  <text x="456" y="490" fill="#111" font-family="Arial, sans-serif" font-size="20" font-weight="800">Dividendes</text>
+  <text x="786" y="490" fill="#111" font-family="Arial, sans-serif" font-size="20" font-weight="800">Versements</text>
+</svg>

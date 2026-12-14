@@ -7,10 +7,10 @@ import { motion, AnimatePresence } from 'framer-motion'
 import { Menu, X } from 'lucide-react'
 
 const navLinks = [
-  { href: '#about', label: 'À propos' },
-  { href: '#skills', label: 'Compétences' },
-  { href: '#vibe-coding', label: 'Vibe Coding' },
   { href: '#projects', label: 'Projets' },
+  { href: '#vibe-coding', label: 'Vibe Coding' },
+  { href: '#skills', label: 'Compétences' },
+  { href: '#about', label: 'À propos' },
   { href: '#experience', label: 'Expérience' },
   { href: '#contact', label: 'Contact' },
 ]

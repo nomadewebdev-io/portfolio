@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="760" viewBox="0 0 1200 760">
+  <rect width="1200" height="760" fill="#f7f1df"/>
+  <rect x="36" y="36" width="1128" height="688" rx="18" fill="#fff" stroke="#111" stroke-width="12"/>
+  <rect x="36" y="36" width="1128" height="94" rx="18" fill="#ff78bd" stroke="#111" stroke-width="12"/>
+  <rect x="78" y="68" width="200" height="34" rx="17" fill="#111"/>
+  <rect x="886" y="68" width="220" height="34" rx="17" fill="#ffef2f" stroke="#111" stroke-width="6"/>
+  <rect x="74" y="168" width="688" height="430" rx="18" fill="#ffef2f" stroke="#111" stroke-width="10"/>
+  <text x="115" y="235" fill="#111" font-family="Arial, sans-serif" font-size="32" font-weight="800">MODE NEUF + SECONDE MAIN</text>
+  <text x="115" y="292" fill="#111" font-family="Arial, sans-serif" font-size="72" font-weight="900">XEWEL</text>
+  <rect x="115" y="340" width="280" height="58" rx="12" fill="#111"/>
+  <text x="143" y="378" fill="#fff" font-family="Arial, sans-serif" font-size="24" font-weight="700">EXPLORER LA COLLECTION</text>
+  <rect x="790" y="168" width="330" height="206" rx="18" fill="#8d5cff" stroke="#111" stroke-width="10"/>
+  <rect x="790" y="392" width="330" height="206" rx="18" fill="#6ee7b7" stroke="#111" stroke-width="10"/>
+  <circle cx="955" cy="270" r="72" fill="#ff78bd" stroke="#111" stroke-width="10"/>
+  <path d="M830 520h250" stroke="#111" stroke-width="14"/>
+  <circle cx="955" cy="500" r="62" fill="#fff" stroke="#111" stroke-width="10"/>
+  <rect x="74" y="624" width="1046" height="58" rx="12" fill="#111"/>
+  <text x="104" y="662" fill="#fff" font-family="Arial, sans-serif" font-size="24" font-weight="700">SÉNÉGAL · AFRIQUE DE L’OUEST · MARKETPLACE</text>
+</svg>
