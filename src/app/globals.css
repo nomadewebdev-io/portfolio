@@ -25,6 +25,12 @@
 @layer base {
   * {
     border-color: hsl(var(--border));
+    box-sizing: border-box;
+  }
+  html,
+  body {
+    max-width: 100%;
+    overflow-x: clip;
   }
   body {
     background-color: var(--background);
@@ -58,6 +64,8 @@
 /* Gradient text - Silvery white to vibrant emerald */
 .gradient-text { color: #111111; }
 .brutal-card {
+  min-width: 0;
+  max-width: 100%;
   border: 3px solid #111111;
   border-radius: 18px;
   box-shadow: 7px 7px 0 #111111;
@@ -68,14 +76,26 @@
   box-shadow: 10px 10px 0 #111111;
 }
 .brutal-button {
+  min-width: 0;
+  max-width: 100%;
   border: 3px solid #111111 !important;
   border-radius: 12px !important;
   box-shadow: 5px 5px 0 #111111;
   color: #111111 !important;
   text-transform: none;
+  white-space: normal;
+  flex-wrap: wrap;
+  overflow-wrap: anywhere;
+  word-break: normal;
+  text-align: center;
 }
 .brutal-button:hover { transform: translate(-2px, -2px); box-shadow: 7px 7px 0 #111111; }
 .sticker {
+  max-width: 100%;
+  min-width: 0;
+  padding-inline: clamp(0.65rem, 2vw, 1rem);
+  overflow-wrap: anywhere;
+  text-wrap: balance;
   border: 3px solid #111111;
   box-shadow: 4px 4px 0 #111111;
   transform: rotate(-3deg);
@@ -87,6 +107,22 @@
   animation: marquee 24s linear infinite;
 }
 .marquee-track span { white-space: nowrap; }
+.responsive-text,
+h1,
+h2,
+h3,
+p,
+a,
+span {
+  min-width: 0;
+  overflow-wrap: anywhere;
+  text-wrap: pretty;
+}
+h1,
+h2,
+h3 {
+  text-wrap: balance;
+}
 @keyframes marquee { to { transform: translateX(-50%); } }
 
 /* Selection color */

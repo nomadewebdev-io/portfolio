@@ -94,7 +94,7 @@ export default function Skills() {
               whileInView={{ opacity: 1, y: 0 }}
               viewport={{ once: true }}
               transition={{ duration: 0.5, delay: index * 0.1 }}
-              className={`brutal-card p-6 sm:p-8 bg-white flex flex-col justify-between ${item.colSpan}`}
+              className={`brutal-card min-w-0 p-6 sm:p-8 bg-white flex flex-col justify-between ${item.colSpan}`}
             >
               <div>
                 <div className="flex items-center justify-between gap-4 mb-5">

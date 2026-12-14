@@ -55,7 +55,7 @@ export default function VibeCoding() {
           className="mb-12 sm:mb-16"
         >
           <Badge variant="primary" className="mb-5 bg-[#ffef2f]">IA + développement</Badge>
-          <h2 className="max-w-4xl text-3xl sm:text-5xl md:text-6xl font-black font-display leading-[0.95] text-white">
+          <h2 className="max-w-4xl min-w-0 text-[clamp(2rem,7vw,4rem)] font-black font-display leading-[0.95] text-white">
             Vibe Coding : développement augmenté par l&apos;IA
           </h2>
           <p className="mt-5 text-lg sm:text-xl font-bold text-white">

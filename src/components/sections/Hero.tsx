@@ -14,7 +14,7 @@ export default function Hero() {
         <div className="absolute left-[-60px] bottom-12 h-32 w-32 rotate-12 bg-[#8d5cff] border-[3px] border-black" aria-hidden="true" />
 
         <div className="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 w-full">
-          <div className="grid grid-cols-1 lg:grid-cols-[1.18fr_.82fr] gap-12 lg:gap-16 items-center">
+          <div className="grid min-w-0 grid-cols-1 gap-12 lg:grid-cols-[minmax(0,1.18fr)_minmax(260px,.82fr)] lg:gap-16 items-center">
             <motion.div
               initial={{ opacity: 0, x: -30 }}
               animate={{ opacity: 1, x: 0 }}
@@ -27,10 +27,10 @@ export default function Hero() {
                 </span>
               </div>
 
-              <p className="mb-4 text-sm sm:text-base font-black uppercase tracking-[0.18em]">
+              <p className="mb-4 min-w-0 text-sm sm:text-base font-black uppercase tracking-[clamp(0.08em,0.5vw,0.18em)] text-wrap-balance">
                 Mamadou Diallo · Développeur autodidacte, depuis 2023
               </p>
-              <h1 className="font-display text-[clamp(3.2rem,9vw,7.5rem)] leading-[0.84] tracking-[-0.055em] text-black">
+              <h1 className="min-w-0 font-display text-[clamp(2.5rem,9vw,7.5rem)] leading-[0.88] tracking-[-0.055em] text-black">
                 CODE QUI
                 <span className="block text-[#7c3aed]">FONCTIONNE.</span>
                 <span className="relative inline-block mt-3 rounded-xl bg-[#ffef2f] px-3 pb-2 border-[3px] border-black shadow-[7px_7px_0_#111] text-[0.58em] rotate-[-1deg]">
@@ -38,21 +38,21 @@ export default function Hero() {
                 </span>
               </h1>
 
-              <p className="mt-8 max-w-2xl text-base sm:text-lg md:text-xl leading-relaxed text-black/75 font-medium">
+              <p className="mt-8 max-w-2xl min-w-0 text-base sm:text-lg md:text-xl leading-relaxed text-black/75 font-medium">
                 Basé à Dakar, j&apos;accompagne les entreprises, startups et indépendants dans la création de solutions web modernes, rapides et performantes en TypeScript, React, Next.js et Node.js.
               </p>
 
               <div className="mt-8 flex flex-wrap items-center gap-4">
                 <a
                   href="#projects"
-                  className="brutal-button brutal-card inline-flex min-h-[52px] items-center gap-3 bg-[#ffef2f] px-6 py-3 font-black"
+                  className="brutal-button brutal-card inline-flex min-h-[52px] max-w-full items-center justify-center gap-3 bg-[#ffef2f] px-[clamp(0.75rem,4vw,1.5rem)] py-3 font-black"
                 >
                   Voir mes projets
                   <ArrowDownRight size={22} strokeWidth={3} />
                 </a>
                 <a
                   href="#vibe-coding"
-                  className="brutal-button inline-flex min-h-[52px] items-center rounded-xl bg-white px-6 py-3 font-black"
+                  className="brutal-button inline-flex min-h-[52px] max-w-full items-center justify-center rounded-xl bg-white px-[clamp(0.75rem,4vw,1.5rem)] py-3 font-black"
                 >
                   Mon approche IA
                 </a>
@@ -63,7 +63,7 @@ export default function Hero() {
               initial={{ opacity: 0, rotate: 8, scale: 0.95 }}
               animate={{ opacity: 1, rotate: 3, scale: 1 }}
               transition={{ duration: 0.6, delay: 0.1 }}
-              className="relative mx-auto w-full max-w-[430px]"
+              className="relative mx-auto w-full min-w-0 max-w-[430px]"
             >
               <div className="absolute -inset-3 translate-x-4 translate-y-4 rounded-[22px] bg-[#ff78bd] border-[3px] border-black" aria-hidden="true" />
               <div className="relative aspect-[4/5] overflow-hidden rounded-[18px] border-[3px] border-black bg-white">

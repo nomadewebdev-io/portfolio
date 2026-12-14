@@ -56,14 +56,14 @@ export default function Contact() {
                 href="https://wa.me/221777661326"
                 target="_blank"
                 rel="noopener noreferrer"
-                className="brutal-card flex items-center gap-4 p-4 bg-[#6ee7b7]"
+                className="brutal-card flex min-w-0 items-center gap-4 p-4 bg-[#6ee7b7]"
               >
                 <div className="p-3 rounded-xl bg-white text-black border-[3px] border-black flex-shrink-0">
                   <MessageCircle size={20} />
                 </div>
-                <div>
+                <div className="min-w-0">
                   <p className="text-xs text-black/70 font-bold">WhatsApp direct</p>
-                  <p className="font-black text-black text-sm sm:text-base">
+                  <p className="min-w-0 font-black text-black text-sm sm:text-base overflow-wrap-anywhere">
                     +221 77 766 13 26
                   </p>
                 </div>
@@ -72,14 +72,14 @@ export default function Contact() {
               {/* Téléphone direct */}
               <a
                 href="tel:+221777661326"
-                className="brutal-card flex items-center gap-4 p-4 bg-[#ff78bd]"
+                className="brutal-card flex min-w-0 items-center gap-4 p-4 bg-[#ff78bd]"
               >
                 <div className="p-3 rounded-xl bg-white text-black border-[3px] border-black flex-shrink-0">
                   <Phone size={20} />
                 </div>
-                <div>
+                <div className="min-w-0">
                   <p className="text-xs text-black/70 font-bold">Téléphone direct</p>
-                  <p className="font-black text-black text-sm sm:text-base">
+                  <p className="min-w-0 font-black text-black text-sm sm:text-base overflow-wrap-anywhere">
                     +221 77 766 13 26
                   </p>
                 </div>
@@ -88,14 +88,14 @@ export default function Contact() {
               {/* Email direct */}
               <a
                 href="mailto:nomadewebdev@gmail.com"
-                className="brutal-card flex items-center gap-4 p-4 bg-white"
+                className="brutal-card flex min-w-0 items-center gap-4 p-4 bg-white"
               >
                 <div className="p-3 rounded-xl bg-[#ffef2f] text-black border-[3px] border-black flex-shrink-0">
                   <Mail size={20} />
                 </div>
-                <div>
+                <div className="min-w-0">
                   <p className="text-xs text-black/70 font-bold">Email professionnel</p>
-                  <p className="font-black text-black text-sm sm:text-base">
+                  <p className="min-w-0 font-black text-black text-sm sm:text-base overflow-wrap-anywhere">
                     nomadewebdev@gmail.com
                   </p>
                 </div>

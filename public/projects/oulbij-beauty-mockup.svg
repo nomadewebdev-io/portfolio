@@ -9,7 +9,10 @@
   <path d="M228 430c30-92 142-92 172 0" fill="#8d5cff" stroke="#111" stroke-width="10"/>
   <circle cx="314" cy="350" r="68" fill="#f7f1df" stroke="#111" stroke-width="10"/>
   <rect x="594" y="168" width="526" height="512" rx="18" fill="#fff" stroke="#111" stroke-width="10"/>
-  <text x="636" y="232" fill="#111" font-family="Arial, sans-serif" font-size="44" font-weight="900">RÉSERVER UNE PRESTATION</text>
+  <text x="636" y="232" fill="#111" font-family="Arial, sans-serif" font-size="30" font-weight="900">
+    <tspan x="636" dy="0">RÉSERVER UNE</tspan>
+    <tspan x="636" dy="38">PRESTATION</tspan>
+  </text>
   <rect x="636" y="280" width="442" height="82" rx="12" fill="#f7f1df" stroke="#111" stroke-width="7"/>
   <text x="662" y="330" fill="#111" font-family="Arial, sans-serif" font-size="24" font-weight="700">Choisir une prestation</text>
   <rect x="636" y="388" width="442" height="82" rx="12" fill="#f7f1df" stroke="#111" stroke-width="7"/>

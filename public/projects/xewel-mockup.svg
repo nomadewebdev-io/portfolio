@@ -7,8 +7,8 @@
   <rect x="74" y="168" width="688" height="430" rx="18" fill="#ffef2f" stroke="#111" stroke-width="10"/>
   <text x="115" y="235" fill="#111" font-family="Arial, sans-serif" font-size="32" font-weight="800">MODE NEUF + SECONDE MAIN</text>
   <text x="115" y="292" fill="#111" font-family="Arial, sans-serif" font-size="72" font-weight="900">XEWEL</text>
-  <rect x="115" y="340" width="280" height="58" rx="12" fill="#111"/>
-  <text x="143" y="378" fill="#fff" font-family="Arial, sans-serif" font-size="24" font-weight="700">EXPLORER LA COLLECTION</text>
+  <rect x="115" y="340" width="420" height="58" rx="12" fill="#111"/>
+  <text x="325" y="378" fill="#fff" font-family="Arial, sans-serif" font-size="20" font-weight="700" text-anchor="middle" textLength="360" lengthAdjust="spacingAndGlyphs">EXPLORER LA COLLECTION</text>
   <rect x="790" y="168" width="330" height="206" rx="18" fill="#8d5cff" stroke="#111" stroke-width="10"/>
   <rect x="790" y="392" width="330" height="206" rx="18" fill="#6ee7b7" stroke="#111" stroke-width="10"/>
   <circle cx="955" cy="270" r="72" fill="#ff78bd" stroke="#111" stroke-width="10"/>

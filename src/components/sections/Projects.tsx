@@ -97,10 +97,10 @@ export default function Projects() {
           initial={{ opacity: 0, y: 20 }}
           whileInView={{ opacity: 1, y: 0 }}
           viewport={{ once: true, amount: 0.25 }}
-          className="mb-12 md:mb-16 text-center"
+          className="mb-12 md:mb-16 min-w-0 text-center"
         >
           <Badge variant="outline" className="mb-5">Projets</Badge>
-          <h2 className="text-4xl sm:text-5xl md:text-7xl font-black font-display tracking-[-0.04em]">
+          <h2 className="text-[clamp(2.25rem,8vw,4.5rem)] font-black font-display leading-[0.95] tracking-[-0.04em]">
             DU CONCEPT AU PRODUIT
           </h2>
           <p className="mt-5 text-black/70 text-base sm:text-lg max-w-2xl mx-auto">
@@ -108,7 +108,7 @@ export default function Projects() {
           </p>
         </motion.div>
 
-        <div className="grid grid-cols-1 gap-8 lg:grid-cols-2">
+        <div className="grid min-w-0 grid-cols-1 gap-8 lg:grid-cols-2">
           {primaryProjects.map((project, index) => {
             const ProjectIcon = project.icon
             return (
@@ -118,10 +118,10 @@ export default function Projects() {
                 whileInView={{ opacity: 1, y: 0 }}
                 viewport={{ once: true, amount: 0.15 }}
                 transition={{ duration: 0.45, delay: index * 0.08 }}
-                className={`brutal-card overflow-hidden bg-white ${index === 0 ? 'lg:col-span-2' : ''}`}
+                className={`brutal-card min-w-0 overflow-hidden bg-white ${index === 0 ? 'lg:col-span-2' : ''}`}
               >
                 {project.image && (
-                  <div className={`relative border-b-[3px] border-black bg-[#f7f1df] ${index === 0 ? 'aspect-[16/7] min-h-[260px]' : 'aspect-[16/10]'}`}>
+                  <div className={`relative border-b-[3px] border-black bg-[#f7f1df] ${index === 0 ? 'aspect-[16/7] min-h-0 sm:min-h-[260px]' : 'aspect-[16/10] min-h-0'}`}>
                     <Image
                       src={project.image}
                       alt={`Aperçu visuel du projet ${project.title}`}
@@ -135,23 +135,23 @@ export default function Projects() {
                 )}
 
                 <div className="p-6 sm:p-8">
-                  <div className="mb-5 flex items-start justify-between gap-4">
+                  <div className="mb-5 flex min-w-0 items-start justify-between gap-3">
                     <div className="flex h-12 w-12 items-center justify-center rounded-xl border-[3px] border-black bg-[#ffef2f] shadow-[3px_3px_0_#111]">
                       <ProjectIcon size={22} strokeWidth={2.5} />
                     </div>
-                    <div className="flex flex-col items-end gap-2">
+                    <div className="flex min-w-0 max-w-[70%] flex-wrap justify-end gap-2">
                       {project.aiAssisted && (
-                        <span className="rounded-lg border-[3px] border-black bg-[#ff78bd] px-2.5 py-1 text-xs font-bold">
+                        <span className="max-w-full rounded-lg border-[3px] border-black bg-[#ff78bd] px-[clamp(0.5rem,2vw,0.625rem)] py-1 text-center text-xs font-bold">
                           Conçu avec l&apos;IA
                         </span>
                       )}
-                      <span className={`rounded-lg border-[3px] border-black px-2.5 py-1 text-xs font-bold ${statusClass[project.status]}`}>
+                      <span className={`max-w-full rounded-lg border-[3px] border-black px-[clamp(0.5rem,2vw,0.625rem)] py-1 text-center text-xs font-bold ${statusClass[project.status]}`}>
                         {project.status}
                       </span>
                     </div>
                   </div>
 
-                  <h3 className="mb-3 text-2xl sm:text-3xl font-black font-display">{project.title}</h3>
+                  <h3 className="mb-3 min-w-0 text-[clamp(1.5rem,6vw,2rem)] font-black font-display">{project.title}</h3>
                   <p className="mb-6 max-w-3xl text-sm sm:text-base leading-relaxed text-black/70">{project.description}</p>
 
                   {project.aiAssisted && project.aiNote && (
@@ -170,13 +170,13 @@ export default function Projects() {
                   </div>
 
                   {(project.demo || project.github) && (
-                    <div className="flex flex-wrap gap-3 border-t-[3px] border-black pt-5">
+                    <div className="flex min-w-0 flex-wrap gap-3 border-t-[3px] border-black pt-5">
                       {project.demo && (
                         <a
                           href={project.demo}
                           target="_blank"
                           rel="noopener noreferrer"
-                          className="brutal-button inline-flex min-h-[48px] items-center gap-2 bg-[#ffef2f] px-5 py-3 text-sm font-black"
+                          className="brutal-button inline-flex min-h-[48px] max-w-full items-center justify-center gap-2 px-[clamp(0.75rem,4vw,1.25rem)] py-3 text-sm font-black bg-[#ffef2f]"
                         >
                           <ExternalLink size={18} />
                           Voir la démo
@@ -187,7 +187,7 @@ export default function Projects() {
                           href={project.github}
                           target="_blank"
                           rel="noopener noreferrer"
-                          className="brutal-button inline-flex min-h-[48px] items-center gap-2 bg-white px-5 py-3 text-sm font-black"
+                          className="brutal-button inline-flex min-h-[48px] max-w-full items-center justify-center gap-2 px-[clamp(0.75rem,4vw,1.25rem)] py-3 text-sm font-black bg-white"
                         >
                           <Github size={18} />
                           Code source
@@ -216,17 +216,17 @@ export default function Projects() {
                   className="brutal-card flex min-h-[390px] flex-col justify-between bg-white p-6"
                 >
                   <div>
-                    <div className="mb-5 flex items-start justify-between gap-3">
+                    <div className="mb-5 flex min-w-0 items-start justify-between gap-3">
                       <div className="flex h-11 w-11 items-center justify-center rounded-xl border-[3px] border-black bg-[#6ee7b7]">
                         <ProjectIcon size={20} strokeWidth={2.5} />
                       </div>
-                      <span className={`rounded-lg border-[3px] border-black px-2 py-1 text-[11px] font-bold ${statusClass[project.status]}`}>
+                      <span className={`max-w-[65%] rounded-lg border-[3px] border-black px-[clamp(0.4rem,2vw,0.5rem)] py-1 text-center text-[11px] font-bold ${statusClass[project.status]}`}>
                         {project.status}
                       </span>
                     </div>
                     <h3 className="mb-3 text-xl font-black font-display">{project.title}</h3>
                     <p className="mb-5 text-sm leading-relaxed text-black/70">{project.description}</p>
-                    <div className="mb-5 flex flex-wrap gap-2">
+                    <div className="mb-5 flex min-w-0 flex-wrap gap-2">
                       {project.tags.map((tag) => (
                         <span key={tag} className="rounded-lg border-[2px] border-black bg-[#f7f1df] px-2 py-1 text-[11px] font-bold">
                           {tag}
