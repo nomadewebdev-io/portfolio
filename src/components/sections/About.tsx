@@ -26,7 +26,7 @@ const highlights = [
 
 export default function About() {
   return (
-    <section id="about" className="py-20 md:py-32">
+    <section id="about" className="py-20 md:py-32 border-b-[3px] border-black bg-[#f7f1df]">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <motion.div
           initial={{ opacity: 0, y: 20 }}
@@ -36,10 +36,10 @@ export default function About() {
           className="text-center mb-16"
         >
           <Badge variant="outline" className="mb-4">À propos</Badge>
-          <h2 className="text-3xl md:text-5xl font-bold font-display mb-4">
+          <h2 className="text-3xl md:text-5xl font-black font-display mb-4">
             Qui suis-je ?
           </h2>
-          <p className="text-muted-foreground text-lg max-w-2xl mx-auto">
+          <p className="text-black/70 text-lg max-w-2xl mx-auto">
             Découvrez mon parcours et ma passion pour le développement web
           </p>
         </motion.div>
@@ -58,7 +58,7 @@ export default function About() {
               <div className="absolute -inset-3 bg-gradient-to-tr from-emerald-500/15 via-emerald-800/10 to-transparent rounded-3xl blur-2xl pointer-events-none" />
 
               {/* Main portrait frame */}
-              <div className="relative rounded-3xl p-3 bg-slate-900/90 border border-white/10 shadow-2xl backdrop-blur-sm">
+              <div className="relative rounded-[18px] p-3 bg-[#ff78bd] border-[3px] border-black shadow-[8px_8px_0_#111] rotate-[-2deg]">
                 <div className="relative aspect-[4/5] w-full rounded-2xl overflow-hidden bg-slate-950">
                   <Image
                     src="/profile.png"
@@ -99,19 +99,19 @@ export default function About() {
             className="space-y-6"
           >
             <div className="space-y-4">
-              <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-emerald-500/10 border border-emerald-500/25 text-emerald-400 text-sm font-medium">
+              <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-lg bg-[#ffef2f] border-[3px] border-black text-black text-sm font-bold shadow-[3px_3px_0_#111]">
                 <CheckCircle2 size={16} />
                 <span>Développeur autodidacte, depuis 2023</span>
               </div>
-              <h3 className="text-2xl font-bold font-display text-foreground">
+              <h3 className="text-2xl font-black font-display text-black">
                 Je suis Mamadou Diallo
               </h3>
-              <p className="text-muted-foreground leading-relaxed">
+              <p className="text-black/75 leading-relaxed">
                 Développeur autodidacte depuis 2023 et développeur web full-stack indépendant basé à Dakar.
                 Je conçois des applications modernes et performantes en accompagnant les startups, PME et porteurs
                 de projet dans la réalisation de leurs solutions digitales.
               </p>
-              <p className="text-muted-foreground leading-relaxed">
+              <p className="text-black/75 leading-relaxed">
                 Mon approche privilégie la clarté du code, l&apos;expérience utilisateur, la communication transparente
                 et le respect rigoureux des délais. Chaque projet est conçu sur-mesure pour créer un réel impact.
               </p>
@@ -122,7 +122,7 @@ export default function About() {
               {highlights.map((item) => (
                 <div
                   key={item.title}
-                  className="p-4 rounded-xl bg-slate-900/80 border border-white/10 hover:border-emerald-500/30 transition-colors"
+                  className="brutal-card p-4 bg-white"
                 >
                   <item.icon className="w-7 h-7 text-emerald-400 mb-3" />
                   <h4 className="font-semibold mb-1 text-sm">{item.title}</h4>

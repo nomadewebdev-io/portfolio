@@ -8,9 +8,9 @@ interface BadgeProps {
 
 export default function Badge({ children, variant = 'default', className = '' }: BadgeProps) {
   const variants = {
-    default: 'bg-slate-800 text-slate-200 border border-white/10',
-    primary: 'bg-emerald-950/60 text-emerald-400 border border-emerald-500/30',
-    outline: 'border border-white/15 text-slate-300 bg-white/[0.03]',
+    default: 'bg-[#ff78bd] text-black border-[3px] border-black',
+    primary: 'bg-[#ffef2f] text-black border-[3px] border-black',
+    outline: 'border-[3px] border-black text-black bg-white',
   }
 
   return (

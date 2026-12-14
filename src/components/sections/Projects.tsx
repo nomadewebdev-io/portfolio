@@ -14,6 +14,8 @@ interface Project {
   icon: any
   github?: string
   demo?: string
+  aiAssisted?: boolean
+  aiNote?: string
 }
 
 const statusBadgeStyles: Record<ProjectStatus, string> = {
@@ -31,6 +33,8 @@ const projects: Project[] = [
     tags: ['Next.js', 'React', 'TypeScript', 'Tailwind CSS', 'Supabase', 'PostgreSQL'],
     icon: ShoppingBag,
     demo: 'https://xewel.netlify.app',
+    aiAssisted: true,
+    aiNote: 'L’IA a accéléré la structuration du projet et les premières implémentations. J’ai décidé moi-même l’architecture, vérifié les fonctionnalités et corrigé les détails avant publication.',
   },
   {
     title: 'OULIBIJ BEAUTY',
@@ -54,6 +58,8 @@ const projects: Project[] = [
     tags: ['React', 'TypeScript', 'Tailwind CSS', 'Node.js', 'Express', 'Anthropic API'],
     icon: BarChart3,
     github: 'https://github.com/nomadewebdev-io/analiste-brvm',
+    aiAssisted: true,
+    aiNote: 'L’IA a accéléré le prototypage et les itérations de l’application. J’ai décidé moi-même les choix fonctionnels, vérifié les échanges avec l’API et contrôlé les résultats avant publication.',
   },
   {
     title: 'Application Météo',
@@ -88,10 +94,10 @@ export default function Projects() {
           className="text-center mb-16"
         >
           <Badge variant="outline" className="mb-4">Projets</Badge>
-          <h2 className="text-3xl md:text-5xl font-bold font-display mb-4 tracking-tight">
+          <h2 className="text-3xl md:text-5xl font-black font-display mb-4 tracking-tight">
             Réalisations & Projets
           </h2>
-          <p className="text-muted-foreground text-base sm:text-lg max-w-2xl mx-auto">
+          <p className="text-black/70 text-base sm:text-lg max-w-2xl mx-auto">
             Aperçu des applications en production, en pré-lancement, open source et déployées.
           </p>
         </motion.div>
@@ -110,25 +116,38 @@ export default function Projects() {
                 transition={{ duration: 0.5, delay: index * 0.1 }}
                 className="flex"
               >
-                <div className="w-full flex flex-col justify-between rounded-3xl p-6 sm:p-7 bg-slate-900/80 border border-white/[0.08] hover:border-emerald-500/30 transition-all duration-300 shadow-lg shadow-black/30">
+                <div className="brutal-card w-full flex flex-col justify-between p-6 sm:p-7 bg-white">
                   <div>
                     {/* Project Header */}
                     <div className="flex items-start justify-between gap-4 mb-5">
-                      <div className="w-12 h-12 rounded-2xl bg-emerald-500/10 border border-emerald-500/20 flex items-center justify-center text-emerald-400 flex-shrink-0">
+                      <div className="w-12 h-12 rounded-xl bg-[#ffef2f] border-[3px] border-black flex items-center justify-center text-black flex-shrink-0 shadow-[3px_3px_0_#111]">
                         <ProjectIcon size={22} />
                       </div>
-                      <span className={`px-2.5 py-0.5 rounded-full text-xs font-medium border ${statusBadgeStyles[project.status]}`}>
-                        {project.status}
-                      </span>
+                      <div className="flex flex-col items-end gap-2">
+                        {project.aiAssisted && (
+                          <span className="px-2.5 py-1 rounded-lg text-xs font-bold border-[3px] border-black bg-[#ff78bd] text-black">
+                            Conçu avec l&apos;IA
+                          </span>
+                        )}
+                        <span className={`px-2.5 py-1 rounded-lg text-xs font-bold border-[3px] border-black ${project.status === 'Déployé' ? 'bg-[#6ee7b7]' : project.status === 'En production' ? 'bg-[#ffef2f]' : project.status === 'Pré-lancement' ? 'bg-[#ff78bd]' : 'bg-[#8d5cff] text-white'}`}>
+                          {project.status}
+                        </span>
+                      </div>
                     </div>
 
                     {/* Title & Description */}
-                    <h3 className="text-xl font-bold font-display mb-3 text-foreground">
+                    <h3 className="text-xl font-black font-display mb-3 text-black">
                       {project.title}
                     </h3>
-                    <p className="text-muted-foreground text-sm mb-6 leading-relaxed">
+                    <p className="text-black/70 text-sm mb-6 leading-relaxed">
                       {project.description}
                     </p>
+                    {project.aiAssisted && project.aiNote && (
+                      <div className="mb-6 rounded-xl border-[3px] border-black bg-[#ff78bd] p-4 shadow-[4px_4px_0_#111]">
+                        <p className="mb-1 text-xs font-black uppercase tracking-wide">Construit avec l&apos;IA</p>
+                        <p className="text-sm leading-relaxed text-black/80">{project.aiNote}</p>
+                      </div>
+                    )}
                   </div>
 
                   <div>
@@ -138,7 +157,7 @@ export default function Projects() {
                         {project.tags.map((tag) => (
                           <span
                             key={tag}
-                            className="px-2.5 py-1 rounded-lg text-xs font-medium bg-slate-800/80 text-slate-300 border border-white/5"
+                            className="px-2.5 py-1 rounded-lg text-xs font-bold bg-[#f7f1df] text-black border-[2px] border-black"
                           >
                             {tag}
                           </span>
@@ -154,7 +173,7 @@ export default function Projects() {
                             href={project.github}
                             target="_blank"
                             rel="noopener noreferrer"
-                            className="flex items-center gap-2 text-sm text-slate-300 hover:text-emerald-400 transition-colors py-1.5"
+                            className="flex items-center gap-2 text-sm font-bold text-black hover:text-[#7c3aed] transition-colors py-1.5"
                           >
                             <Github size={18} />
                             Code source
@@ -165,7 +184,7 @@ export default function Projects() {
                             href={project.demo}
                             target="_blank"
                             rel="noopener noreferrer"
-                            className="flex items-center gap-2 text-sm font-medium text-emerald-400 hover:text-emerald-300 transition-colors py-1.5"
+                            className="flex items-center gap-2 text-sm font-bold text-black underline decoration-[3px] decoration-[#ff78bd] transition-colors py-1.5"
                           >
                             <ExternalLink size={18} />
                             Voir la démo

@@ -22,12 +22,12 @@ export default function Button({
   disabled = false,
   type = 'button',
 }: ButtonProps) {
-  const baseStyles = 'inline-flex items-center justify-center font-medium rounded-full transition-all duration-200'
+  const baseStyles = 'brutal-button inline-flex items-center justify-center font-bold transition-all duration-200'
 
   const variants = {
-    primary: 'bg-emerald-600 text-white hover:bg-emerald-500 shadow-lg shadow-emerald-950/40 active:bg-emerald-700 font-semibold',
-    secondary: 'bg-slate-800/80 text-foreground border border-white/10 hover:bg-slate-700/80 hover:border-white/20',
-    outline: 'border border-white/15 text-foreground hover:bg-white/[0.06] hover:border-white/30',
+    primary: 'bg-[#ffef2f] text-black',
+    secondary: 'bg-[#ff78bd] text-black',
+    outline: 'bg-white text-black',
   }
 
   const sizes = {

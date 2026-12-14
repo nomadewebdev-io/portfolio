@@ -11,6 +11,7 @@ const socialLinks = [
 const footerLinks = [
   { href: '#about', label: 'À propos' },
   { href: '#skills', label: 'Compétences' },
+  { href: '#vibe-coding', label: 'Vibe Coding' },
   { href: '#projects', label: 'Projets' },
   { href: '#experience', label: 'Expérience' },
   { href: '#contact', label: 'Contact' },
@@ -18,7 +19,7 @@ const footerLinks = [
 
 export default function Footer() {
   return (
-    <footer className="relative border-t border-white/10 bg-slate-950/80 backdrop-blur-sm">
+    <footer className="relative border-t-[3px] border-black bg-[#ff78bd]">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12">
         <div className="grid grid-cols-1 md:grid-cols-3 gap-8 md:gap-12">
           {/* Brand */}
@@ -28,20 +29,20 @@ export default function Footer() {
                 Mamadou Diallo
               </span>
             </Link>
-            <p className="text-muted-foreground text-sm leading-relaxed">
+            <p className="text-black/75 text-sm leading-relaxed">
               Développeur Web Full-Stack indépendant basé à Dakar. Création d&apos;applications performantes, intuitives et adaptées aux réalités du marché.
             </p>
           </div>
 
           {/* Navigation */}
           <div>
-            <h3 className="text-sm font-semibold mb-4 text-foreground uppercase tracking-wider">Navigation</h3>
+            <h3 className="text-sm font-bold mb-4 text-black uppercase tracking-wider">Navigation</h3>
             <ul className="space-y-2.5">
               {footerLinks.map((link) => (
                 <li key={link.href}>
                   <Link
                     href={link.href}
-                    className="text-muted-foreground hover:text-emerald-400 transition-colors text-sm py-1 inline-block"
+                    className="text-black hover:underline transition-colors text-sm py-1 inline-block"
                   >
                     {link.label}
                   </Link>
@@ -52,7 +53,7 @@ export default function Footer() {
 
           {/* Social */}
           <div>
-            <h3 className="text-sm font-semibold mb-4 text-foreground uppercase tracking-wider">Échangeons</h3>
+            <h3 className="text-sm font-bold mb-4 text-black uppercase tracking-wider">Échangeons</h3>
             <div className="flex items-center gap-3">
               {socialLinks.map((social) => (
                 <a
@@ -60,7 +61,7 @@ export default function Footer() {
                   href={social.href}
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="w-10 h-10 rounded-xl bg-slate-900 border border-white/10 flex items-center justify-center text-slate-300 hover:text-emerald-400 hover:border-emerald-500/40 transition-all"
+                  className="w-11 h-11 rounded-xl bg-[#ffef2f] border-[3px] border-black flex items-center justify-center text-black shadow-[4px_4px_0_#111] transition-all"
                   aria-label={social.label}
                 >
                   <social.icon size={18} />
@@ -72,7 +73,7 @@ export default function Footer() {
 
         {/* Bottom */}
         <div className="mt-12 pt-8 border-t border-white/5">
-          <div className="flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-muted-foreground">
+          <div className="flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-black/75">
             <p>
               © {new Date().getFullYear()} Mamadou Diallo. Tous droits réservés.
             </p>

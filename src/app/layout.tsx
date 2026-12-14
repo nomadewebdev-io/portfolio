@@ -1,5 +1,5 @@
 import type { Metadata } from 'next'
-import { Inter, Space_Grotesk } from 'next/font/google'
+import { Inter, Archivo_Black } from 'next/font/google'
 import './globals.css'
 import Navbar from '@/components/layout/Navbar'
 import Footer from '@/components/layout/Footer'
@@ -10,31 +10,32 @@ const inter = Inter({
   variable: '--font-inter',
 })
 
-const spaceGrotesk = Space_Grotesk({
+const archivoBlack = Archivo_Black({
   subsets: ['latin'],
+  weight: '400',
   variable: '--font-space-grotesk',
 })
 
 export const metadata: Metadata = {
-  metadataBase: new URL('https://portfolio-nomade.netlify.app'),
+  metadataBase: new URL('https://portfolio-theta-one-7h1o0y40ai.vercel.app'),
   alternates: {
-    canonical: 'https://portfolio-nomade.netlify.app',
+    canonical: 'https://portfolio-theta-one-7h1o0y40ai.vercel.app',
   },
   title: 'Mamadou Diallo | Développeur Web Full-Stack',
-  description: 'Développeur Web Full-Stack indépendant basé à Dakar, autodidacte depuis 2023. Conception d\'applications web modernes et performantes.',
-  keywords: ['développeur web', 'full-stack', 'indépendant', 'React', 'Next.js', 'Node.js', 'Dakar', 'Sénégal'],
+  description: 'Développeur Web Full-Stack indépendant basé à Dakar, spécialisé en vibe coding et développement assisté par IA. Applications web modernes et performantes.',
+  keywords: ['développeur web', 'full-stack', 'indépendant', 'React', 'Next.js', 'Node.js', 'Dakar', 'Sénégal', 'vibe coding', 'développement assisté par IA'],
   authors: [{ name: 'Mamadou Diallo' }],
   icons: {
     icon: '/profile.png',
   },
   openGraph: {
     title: 'Mamadou Diallo | Développeur Web Full-Stack',
-    description: 'Développeur Web Full-Stack indépendant basé à Dakar, autodidacte depuis 2023. Applications web modernes et performantes.',
-    url: 'https://portfolio-nomade.netlify.app',
+    description: 'Développeur Web Full-Stack indépendant basé à Dakar, spécialisé en vibe coding et développement assisté par IA. Applications web modernes et performantes.',
+    url: 'https://portfolio-theta-one-7h1o0y40ai.vercel.app',
     type: 'website',
     images: [
       {
-        url: 'https://portfolio-nomade.netlify.app/profile.png',
+        url: 'https://portfolio-theta-one-7h1o0y40ai.vercel.app/profile.png',
         width: 720,
         height: 1280,
         alt: 'Mamadou Diallo - Développeur Web Full-Stack',
@@ -44,8 +45,8 @@ export const metadata: Metadata = {
   twitter: {
     card: 'summary_large_image',
     title: 'Mamadou Diallo | Développeur Web Full-Stack',
-    description: 'Développeur Web Full-Stack indépendant basé à Dakar, autodidacte depuis 2023. Applications web modernes et performantes.',
-    images: ['https://portfolio-nomade.netlify.app/profile.png'],
+    description: 'Développeur Web Full-Stack indépendant basé à Dakar, spécialisé en vibe coding et développement assisté par IA. Applications web modernes et performantes.',
+    images: ['https://portfolio-theta-one-7h1o0y40ai.vercel.app/profile.png'],
   },
 }
 
@@ -55,8 +56,8 @@ export default function RootLayout({
   children: React.ReactNode
 }) {
   return (
-    <html lang="fr" className="dark">
-      <body className={`${inter.variable} ${spaceGrotesk.variable} font-sans`}>
+    <html lang="fr">
+      <body className={`${inter.variable} ${archivoBlack.variable} font-sans`}>
         <Navbar />
         <main className="min-h-screen">
           {children}

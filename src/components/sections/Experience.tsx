@@ -21,7 +21,7 @@ const experiences = [
 
 export default function Experience() {
   return (
-    <section id="experience" className="py-20 md:py-32">
+    <section id="experience" className="py-20 md:py-32 border-y-[3px] border-black bg-[#ffef2f]">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         {/* Header */}
         <motion.div
@@ -32,10 +32,10 @@ export default function Experience() {
           className="text-center mb-16"
         >
           <Badge variant="outline" className="mb-4">Expérience</Badge>
-          <h2 className="text-3xl md:text-5xl font-bold font-display mb-4 tracking-tight">
+          <h2 className="text-3xl md:text-5xl font-black font-display mb-4 tracking-tight">
             Mon Parcours Professionnel
           </h2>
-          <p className="text-muted-foreground text-base sm:text-lg max-w-2xl mx-auto">
+          <p className="text-black/70 text-base sm:text-lg max-w-2xl mx-auto">
             Une progression continue axée sur l&apos;impact concret et la rigueur d&apos;exécution.
           </p>
         </motion.div>
@@ -63,31 +63,31 @@ export default function Experience() {
 
                 {/* Content */}
                 <div className={`flex-1 ml-8 md:ml-0 ${index % 2 === 0 ? 'md:pr-12 md:text-right' : 'md:pl-12'}`}>
-                  <div className="p-6 sm:p-7 rounded-3xl bg-slate-900/80 border border-white/10 hover:border-emerald-500/30 transition-colors shadow-lg shadow-black/30">
+                  <div className="brutal-card p-6 sm:p-7 bg-white">
                     {/* Header */}
                     <div className={`flex items-center gap-2 mb-2 ${index % 2 === 0 ? 'md:justify-end' : ''}`}>
                       <Briefcase size={17} className="text-emerald-400" />
-                      <span className="text-sm text-emerald-400 font-semibold">{exp.period}</span>
+                      <span className="text-sm text-black font-black">{exp.period}</span>
                     </div>
 
-                    <h3 className="text-xl font-bold font-display mb-1 text-foreground">{exp.title}</h3>
-                    <p className="text-slate-300 font-medium text-sm mb-2">{exp.company}</p>
+                    <h3 className="text-xl font-black font-display mb-1 text-black">{exp.title}</h3>
+                    <p className="text-black/75 font-bold text-sm mb-2">{exp.company}</p>
 
-                    <div className={`flex items-center gap-4 text-xs text-muted-foreground mb-4 ${index % 2 === 0 ? 'md:justify-end' : ''}`}>
+                    <div className={`flex items-center gap-4 text-xs text-black/70 mb-4 ${index % 2 === 0 ? 'md:justify-end' : ''}`}>
                       <span className="flex items-center gap-1">
                         <MapPin size={13} className="text-emerald-400" />
                         {exp.location}
                       </span>
                     </div>
 
-                    <p className="text-muted-foreground text-sm mb-4 leading-relaxed">
+                    <p className="text-black/75 text-sm mb-4 leading-relaxed">
                       {exp.description}
                     </p>
 
                     {/* Achievements */}
                     <ul className={`space-y-2 ${index % 2 === 0 ? 'md:text-right' : ''}`}>
                       {exp.achievements.map((achievement, i) => (
-                        <li key={i} className="flex items-center gap-2.5 text-sm text-slate-300">
+                        <li key={i} className="flex items-center gap-2.5 text-sm text-black/80">
                           <span className="w-1.5 h-1.5 rounded-full bg-emerald-400 flex-shrink-0" />
                           {index % 2 === 0 ? (
                             <span className="md:flex md:flex-row-reverse">{achievement}</span>

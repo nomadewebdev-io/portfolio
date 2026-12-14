@@ -77,10 +77,10 @@ export default function Skills() {
           className="text-center mb-16"
         >
           <Badge variant="outline" className="mb-4">Compétences</Badge>
-          <h2 className="text-3xl md:text-5xl font-bold font-display mb-4 tracking-tight">
+          <h2 className="text-3xl md:text-5xl font-black font-display mb-4 tracking-tight">
             Stack Technique & Savoir-Faire
           </h2>
-          <p className="text-muted-foreground text-base sm:text-lg max-w-2xl mx-auto">
+          <p className="text-black/70 text-base sm:text-lg max-w-2xl mx-auto">
             Technologies et outils mis en pratique à travers mes différents projets.
           </p>
         </motion.div>
@@ -94,7 +94,7 @@ export default function Skills() {
               whileInView={{ opacity: 1, y: 0 }}
               viewport={{ once: true }}
               transition={{ duration: 0.5, delay: index * 0.1 }}
-              className={`p-6 sm:p-8 rounded-3xl border ${item.accent} backdrop-blur-sm transition-all duration-300 hover:border-emerald-500/40 hover:shadow-xl hover:shadow-black/40 flex flex-col justify-between ${item.colSpan}`}
+              className={`brutal-card p-6 sm:p-8 bg-white flex flex-col justify-between ${item.colSpan}`}
             >
               <div>
                 <div className="flex items-center justify-between gap-4 mb-5">
@@ -103,10 +103,10 @@ export default function Skills() {
                       <item.icon className="w-6 h-6" />
                     </div>
                     <div>
-                      <h3 className="text-lg sm:text-xl font-bold font-display text-foreground">
+                      <h3 className="text-lg sm:text-xl font-black font-display text-black">
                         {item.title}
                       </h3>
-                      <p className="text-xs sm:text-sm text-muted-foreground">
+                      <p className="text-xs sm:text-sm text-black/70">
                         {item.subtitle}
                       </p>
                     </div>
@@ -114,10 +114,10 @@ export default function Skills() {
                 </div>
 
                 {/* Capabilities list */}
-                <ul className="space-y-2.5 mb-6 text-sm text-slate-300">
+                <ul className="space-y-2.5 mb-6 text-sm text-black/80">
                   {item.capabilities.map((cap) => (
                     <li key={cap} className="flex items-start gap-2.5">
-                      <CheckCircle2 size={16} className="text-emerald-400 mt-0.5 flex-shrink-0" />
+                      <CheckCircle2 size={16} className="text-[#7c3aed] mt-0.5 flex-shrink-0" strokeWidth={3} />
                       <span>{cap}</span>
                     </li>
                   ))}
@@ -129,7 +129,7 @@ export default function Skills() {
                 {item.tags.map((tag) => (
                   <span
                     key={tag}
-                    className="px-3 py-1 rounded-full text-xs font-medium bg-slate-800/80 text-slate-200 border border-white/10"
+                    className="px-3 py-1 rounded-lg text-xs font-bold bg-[#ffef2f] text-black border-[3px] border-black"
                   >
                     {tag}
                   </span>

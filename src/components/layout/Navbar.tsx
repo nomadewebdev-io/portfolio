@@ -9,6 +9,7 @@ import { Menu, X } from 'lucide-react'
 const navLinks = [
   { href: '#about', label: 'À propos' },
   { href: '#skills', label: 'Compétences' },
+  { href: '#vibe-coding', label: 'Vibe Coding' },
   { href: '#projects', label: 'Projets' },
   { href: '#experience', label: 'Expérience' },
   { href: '#contact', label: 'Contact' },
@@ -32,7 +33,7 @@ export default function Navbar() {
       animate={{ y: 0 }}
       className={`fixed top-0 left-0 right-0 z-50 transition-all duration-300 ${
         isScrolled
-          ? 'bg-background/80 backdrop-blur-lg border-b border-white/10'
+          ? 'bg-[#f7f1df]/95 backdrop-blur-lg border-b-[3px] border-black'
           : 'bg-transparent'
       }`}
     >
@@ -40,7 +41,7 @@ export default function Navbar() {
         <div className="flex items-center justify-between h-16 md:h-20">
           {/* Logo */}
           <Link href="/" className="flex items-center gap-2.5 group">
-            <div className="relative w-8 h-8 rounded-full overflow-hidden ring-1 ring-white/20 group-hover:ring-emerald-400 transition-all">
+            <div className="relative w-9 h-9 rounded-full overflow-hidden border-[3px] border-black">
               <Image
                 src="/profile.png"
                 alt="Mamadou Diallo"
@@ -49,7 +50,7 @@ export default function Navbar() {
                 className="object-cover object-[50%_20%]"
               />
             </div>
-            <span className="text-base sm:text-lg font-bold font-display text-foreground group-hover:text-emerald-400 transition-colors">
+            <span className="text-base sm:text-lg font-bold font-display text-black">
               Mamadou Diallo
             </span>
           </Link>
@@ -60,10 +61,10 @@ export default function Navbar() {
               <Link
                 key={link.href}
                 href={link.href}
-                className="text-sm text-muted-foreground hover:text-foreground transition-colors duration-200 relative group py-2"
+                className="text-sm font-bold text-black hover:text-[#7c3aed] transition-colors duration-200 relative group py-2"
               >
                 {link.label}
-                <span className="absolute -bottom-1 left-0 w-0 h-0.5 bg-emerald-500 transition-all duration-200 group-hover:w-full" />
+                <span className="absolute -bottom-1 left-0 w-0 h-[3px] bg-black transition-all duration-200 group-hover:w-full" />
               </Link>
             ))}
           </div>
@@ -72,7 +73,7 @@ export default function Navbar() {
           <div className="hidden md:block">
             <Link
               href="#contact"
-              className="px-5 py-2.5 rounded-full bg-emerald-600 hover:bg-emerald-500 text-white text-sm font-medium shadow-md shadow-emerald-950/40 transition-all"
+              className="sticker px-5 py-2.5 rounded-xl bg-[#ffef2f] text-black text-sm font-bold transition-all"
             >
               Discutons
             </Link>
@@ -96,7 +97,7 @@ export default function Navbar() {
             initial={{ opacity: 0, height: 0 }}
             animate={{ opacity: 1, height: 'auto' }}
             exit={{ opacity: 0, height: 0 }}
-            className="md:hidden bg-slate-950/95 backdrop-blur-lg border-b border-white/10"
+            className="md:hidden bg-[#f7f1df] backdrop-blur-lg border-y-[3px] border-black"
           >
             <div className="px-4 py-6 space-y-4">
               {navLinks.map((link) => (
@@ -104,7 +105,7 @@ export default function Navbar() {
                   key={link.href}
                   href={link.href}
                   onClick={() => setIsMobileMenuOpen(false)}
-                  className="block text-muted-foreground hover:text-foreground transition-colors py-2.5 text-base"
+                  className="block text-black font-bold hover:text-[#7c3aed] transition-colors py-2.5 text-base"
                 >
                   {link.label}
                 </Link>
@@ -112,7 +113,7 @@ export default function Navbar() {
               <Link
                 href="#contact"
                 onClick={() => setIsMobileMenuOpen(false)}
-                className="block w-full text-center px-5 py-3 rounded-full bg-emerald-600 hover:bg-emerald-500 text-white font-medium min-h-[44px] flex items-center justify-center"
+                className="block w-full text-center px-5 py-3 rounded-xl bg-[#ffef2f] border-[3px] border-black text-black font-black shadow-[4px_4px_0_#111] min-h-[44px] flex items-center justify-center"
               >
                 Discutons
               </Link>

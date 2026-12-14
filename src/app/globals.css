@@ -4,16 +4,16 @@
 
 @layer base {
   :root {
-    --background: 222 47% 4%;
-    --foreground: 210 40% 98%;
-    --primary: 160 84% 39%;
-    --primary-foreground: 210 40% 98%;
-    --secondary: 217 33% 12%;
-    --secondary-foreground: 210 40% 98%;
-    --accent: 158 64% 52%;
-    --accent-foreground: 222 47% 4%;
-    --muted: 217 33% 14%;
-    --muted-foreground: 215 20% 65%;
+    --background: #f7f1df;
+    --foreground: #111111;
+    --primary: #ffef2f;
+    --primary-foreground: #111111;
+    --secondary: #ff78bd;
+    --secondary-foreground: #111111;
+    --accent: #8d5cff;
+    --accent-foreground: #ffffff;
+    --muted: #eee5c9;
+    --muted-foreground: #454545;
     --destructive: 0 84% 60%;
     --destructive-foreground: 0 0% 98%;
     --border: 217 33% 18%;
@@ -27,8 +27,8 @@
     border-color: hsl(var(--border));
   }
   body {
-    background-color: hsl(var(--background));
-    color: hsl(var(--foreground));
+    background-color: var(--background);
+    color: var(--foreground);
     -webkit-font-smoothing: antialiased;
     -moz-osx-font-smoothing: grayscale;
   }
@@ -43,11 +43,11 @@
 }
 
 ::-webkit-scrollbar-track {
-  background: hsl(var(--background));
+  background: var(--background);
 }
 
 ::-webkit-scrollbar-thumb {
-  background: hsl(var(--border));
+  background: #111111;
   border-radius: 4px;
 }
 
@@ -56,27 +56,53 @@
 }
 
 /* Gradient text - Silvery white to vibrant emerald */
-.gradient-text {
-  background-clip: text;
-  -webkit-background-clip: text;
-  color: transparent;
-  background-image: linear-gradient(135deg, #ffffff 20%, #34d399 75%, #059669 100%);
+.gradient-text { color: #111111; }
+.brutal-card {
+  border: 3px solid #111111;
+  border-radius: 18px;
+  box-shadow: 7px 7px 0 #111111;
+  transition: transform 180ms ease, box-shadow 180ms ease;
 }
-
-/* Subtle glass effect */
-.glass {
-  background-color: rgba(15, 23, 42, 0.65);
-  backdrop-filter: blur(12px);
-  border: 1px solid rgba(255, 255, 255, 0.08);
+.brutal-card:hover {
+  transform: translate(-2px, -2px) rotate(-0.25deg);
+  box-shadow: 10px 10px 0 #111111;
 }
-
-/* Glow effect - refined emerald */
-.glow-primary {
-  box-shadow: 0 0 25px rgba(16, 185, 129, 0.25);
+.brutal-button {
+  border: 3px solid #111111 !important;
+  border-radius: 12px !important;
+  box-shadow: 5px 5px 0 #111111;
+  color: #111111 !important;
+  text-transform: none;
 }
+.brutal-button:hover { transform: translate(-2px, -2px); box-shadow: 7px 7px 0 #111111; }
+.sticker {
+  border: 3px solid #111111;
+  box-shadow: 4px 4px 0 #111111;
+  transform: rotate(-3deg);
+}
+.marquee { overflow: hidden; border-block: 3px solid #111111; }
+.marquee-track {
+  display: flex;
+  width: max-content;
+  animation: marquee 24s linear infinite;
+}
+.marquee-track span { white-space: nowrap; }
+@keyframes marquee { to { transform: translateX(-50%); } }
 
 /* Selection color */
 ::selection {
-  background-color: rgba(16, 185, 129, 0.3);
-  color: #ffffff;
+  background-color: #ff78bd;
+  color: #111111;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
 }
