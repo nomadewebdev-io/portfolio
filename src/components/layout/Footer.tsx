@@ -28,6 +28,9 @@ export default function Footer() {
               <span className="text-2xl font-bold gradient-text font-display">
                 Mamadou Diallo
               </span>
+              <span className="ml-2 inline-block rounded-md bg-[#ffef2f] px-2 py-1 text-xs font-black border-2 border-black">
+                nomade.code
+              </span>
             </Link>
             <p className="text-black/75 text-sm leading-relaxed">
               Développeur Web Full-Stack indépendant basé à Dakar. Création d&apos;applications performantes, intuitives et adaptées aux réalités du marché.
@@ -75,7 +78,7 @@ export default function Footer() {
         <div className="mt-12 pt-8 border-t border-white/5">
           <div className="flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-black/75">
             <p>
-              © {new Date().getFullYear()} Mamadou Diallo. Tous droits réservés.
+              © {new Date().getFullYear()} Mamadou Diallo, alias nomade.code. Tous droits réservés.
             </p>
             <p>
               Conçu et développé à Dakar, Sénégal

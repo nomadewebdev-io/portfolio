@@ -61,8 +61,8 @@ export default function About() {
               <div className="relative rounded-[18px] p-3 bg-[#ff78bd] border-[3px] border-black shadow-[8px_8px_0_#111] rotate-[-2deg]">
                 <div className="relative aspect-[4/5] w-full rounded-2xl overflow-hidden bg-slate-950">
                   <Image
-                    src="/profile.png"
-                    alt="Mamadou Diallo"
+                    src="/profile.jpg"
+                    alt="Portrait de Mamadou Diallo, développeur web full-stack"
                     fill
                     sizes="(max-width: 768px) 100vw, 380px"
                     className="object-cover object-[50%_20%] transition-transform duration-500 hover:scale-105"

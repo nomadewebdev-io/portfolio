@@ -43,15 +43,20 @@ export default function Navbar() {
           <Link href="/" className="flex items-center gap-2.5 group">
             <div className="relative w-9 h-9 rounded-full overflow-hidden border-[3px] border-black">
               <Image
-                src="/profile.png"
-                alt="Mamadou Diallo"
+                src="/profile.jpg"
+                alt="Portrait de Mamadou Diallo"
                 fill
                 sizes="32px"
                 className="object-cover object-[50%_20%]"
               />
             </div>
-            <span className="text-base sm:text-lg font-bold font-display text-black">
-              Mamadou Diallo
+            <span className="min-w-0 leading-tight">
+              <span className="block text-base sm:text-lg font-bold font-display text-black">
+                Mamadou Diallo
+              </span>
+              <span className="block text-[10px] sm:text-xs font-black text-[#7c3aed]">
+                nomade.code
+              </span>
             </span>
           </Link>
 

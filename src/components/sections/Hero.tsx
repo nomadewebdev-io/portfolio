@@ -30,6 +30,9 @@ export default function Hero() {
               <p className="mb-4 min-w-0 text-sm sm:text-base font-black uppercase tracking-[clamp(0.08em,0.5vw,0.18em)] text-wrap-balance">
                 Mamadou Diallo · Développeur autodidacte, depuis 2023
               </p>
+              <p className="mb-4 inline-flex rounded-md bg-[#ffef2f] px-3 py-1.5 text-xs font-black text-black border-2 border-black -rotate-1">
+                alias nomade.code
+              </p>
               <h1 className="min-w-0 font-display text-[clamp(2.5rem,9vw,7.5rem)] leading-[0.88] tracking-[-0.055em] text-black">
                 CODE QUI
                 <span className="block text-[#7c3aed]">FONCTIONNE.</span>
@@ -68,8 +71,8 @@ export default function Hero() {
               <div className="absolute -inset-3 translate-x-4 translate-y-4 rounded-[22px] bg-[#ff78bd] border-[3px] border-black" aria-hidden="true" />
               <div className="relative aspect-[4/5] overflow-hidden rounded-[18px] border-[3px] border-black bg-white">
                 <Image
-                  src="/profile.png"
-                  alt="Mamadou Diallo"
+                  src="/profile.jpg"
+                  alt="Portrait de Mamadou Diallo, développeur web full-stack"
                   fill
                   sizes="(max-width: 1024px) 90vw, 430px"
                   className="object-cover object-[50%_20%]"
